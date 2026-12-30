@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "logos": [
+  {
+   "key": "mcdonalds",
+   "file": "logos/mcdonalds.png",
+   "aliases": [
+    "McDonald's",
+    "McDonalds",
+    "McDonald’s",
+    "ماكدونالدز",
+    "ماك"
+   ]
+  },
+  {
+   "key": "kfc",
+   "file": "logos/kfc.png",
+   "aliases": [
+    "KFC",
+    "Kfc",
+    "كنتاكي",
+    "كي اف سي"
+   ]
+  },
+  {
+   "key": "burgerking",
+   "file": "logos/burgerking.png",
+   "aliases": [
+    "Burger King",
+    "BurgerKing",
+    "برجر كنج",
+    "برغر كينج"
+   ]
+  },
+  {
+   "key": "starbucks",
+   "file": "logos/starbucks.png",
+   "aliases": [
+    "Starbucks",
+    "ستاربكس",
+    "ستار بكس"
+   ]
+  },
+  {
+   "key": "tacobell",
+   "file": "logos/tacobell.png",
+   "aliases": [
+    "Taco Bell",
+    "TacoBell",
+    "تيكو بيل"
+   ]
+  },
+  {
+   "key": "nandos",
+   "file": "logos/nandos.png",
+   "aliases": [
+    "Nando's",
+    "Nandos",
+    "Nando’s",
+    "ناندوز"
+   ]
+  },
+  {
+   "key": "hardees",
+   "file": "logos/hardees.png",
+   "aliases": [
+    "Hardee's",
+    "Hardees",
+    "Hardee’s",
+    "هارديز"
+   ]
+  },
+  {
+   "key": "dennys",
+   "file": "logos/dennys.png",
+   "aliases": [
+    "Denny's",
+    "Dennys",
+    "Denny’s",
+    "دينيز"
+   ]
+  },
+  {
+   "key": "chipotle",
+   "file": "logos/chipotle.png",
+   "aliases": [
+    "Chipotle",
+    "Chipotle Mexican Grill",
+    "تشيبوتلي"
+   ]
+  },
+  {
+   "key": "foodpanda",
+   "file": "logos/foodpanda.png",
+   "aliases": [
+    "foodpanda",
+    "Food Panda",
+    "فودباندا"
+   ]
+  },
+  {
+   "key": "ifood",
+   "file": "logos/ifood.png",
+   "aliases": [
+    "iFood",
+    "Ifood"
+   ]
+  },
+  {
+   "key": "ubereats",
+   "file": "logos/ubereats.png",
+   "aliases": [
+    "Uber Eats",
+    "UberEats",
+    "اوبر ايتس"
+   ]
+  },
+  {
+   "key": "deliveroo",
+   "file": "logos/deliveroo.png",
+   "aliases": [
+    "Deliveroo",
+    "دليفرو"
+   ]
+  }
+ ]
+}
